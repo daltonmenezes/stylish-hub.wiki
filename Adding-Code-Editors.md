@@ -3,7 +3,7 @@
 To add one or more code editors, just add an empty **p** tag for each one with the following parameters:
 
 ### alt
-Here you must specify the type of the content to be displayed, in that case **type:code**.
+Here you must specify the type of the content to be displayed, in this case **type:code**.
 
 ### value
 The URL for your code.
