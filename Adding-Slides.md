@@ -3,7 +3,7 @@
 To add one or more slides, just add an empty **p** tag for each one with the following parameters:
 
 ### alt
-Here you must specify the type of the content to be displayed, in that case **type:slide**.
+Here you must specify the type of the content to be displayed, in this case **type:slide**.
 
 ### value
 The key for your slide.
